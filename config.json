@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "updated": "2026-12-09",
   "noise": [
     "i want to connect",
@@ -218,5 +218,24 @@
     "shop now",
     "% off"
   ],
-  "extraKeywords": []
+  "extraKeywords": [],
+  "smartPositive": [
+    "saw your gig",
+    "found your profile",
+    "need your help",
+    "work with you",
+    "start a project",
+    "send me a quote",
+    "your portfolio",
+    "available for"
+  ],
+  "smartNegative": [
+    "view this email",
+    "email preferences",
+    "update your preferences",
+    "copyright",
+    "all rights reserved",
+    "privacy notice",
+    "cookie"
+  ]
 }
