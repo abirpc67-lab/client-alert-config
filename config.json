@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "updated": "2026-12-09",
   "noise": [
     "i want to connect",
@@ -236,7 +236,17 @@
     "investment opportunity",
     "instant loan",
     "bit.ly/",
-    "tinyurl"
+    "tinyurl",
+    "impressions",
+    "view more analytics",
+    "your post has reached",
+    "post analytics",
+    "search appearances",
+    "people viewed",
+    "profile views",
+    "your post is trending",
+    "weekly search",
+    "you appeared"
   ],
   "promo": [
     "newsletter",
