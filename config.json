@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 10,
   "updated": "2026-12-09",
   "noise": [
     "i want to connect",
@@ -253,7 +253,16 @@
     "new jobs matching",
     "job recommendations",
     "recommended jobs",
-    "jobs for you"
+    "jobs for you",
+    "via linkedin",
+    "read on linkedin",
+    "read this article",
+    "join the conversation",
+    "unsubscribe",
+    "newsletter",
+    "daily updates",
+    "search shift",
+    "get daily"
   ],
   "promo": [
     "newsletter",
