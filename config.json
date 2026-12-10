@@ -1,5 +1,5 @@
 {
-  "version": 13,
+  "version": 12,
   "updated": "2026-12-09",
   "noise": [
     "i want to connect",
@@ -331,7 +331,13 @@
     "recharge offer",
     "internet pack",
     "missed call alert",
-    "balance low"
+    "balance low",
+    "saved you a spot in zip",
+    "colleagues at self employed",
+    "your self employed teammates",
+    "spot in zip",
+    "zip game",
+    "teammates saved"
   ],
   "promo": [
     "newsletter",
