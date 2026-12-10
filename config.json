@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 11,
   "updated": "2026-12-09",
   "noise": [
     "i want to connect",
@@ -262,7 +262,11 @@
     "newsletter",
     "daily updates",
     "search shift",
-    "get daily"
+    "get daily",
+    "seo via linkedin",
+    "spam ends",
+    "reply pending",
+    "read this article on linkedin"
   ],
   "promo": [
     "newsletter",
