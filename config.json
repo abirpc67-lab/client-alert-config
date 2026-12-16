@@ -1,6 +1,6 @@
 {
-  "version": 14,
-  "updated": "2026-12-10",
+  "version": 15,
+  "updated": "2026-12-16",
   "noise": [
     "i want to connect",
     "wants to connect",
@@ -369,7 +369,9 @@
     "data offer",
     "minute pack",
     "app update",
-    "update available"
+    "update available",
+    "lipika ai",
+    "lipika"
   ],
   "promo": [
     "newsletter",
@@ -419,6 +421,8 @@
     "discount code",
     "coupon code",
     "sign up now",
-    "limited slots"
+    "limited slots",
+    "lipika ai",
+    "lipika"
   ]
 }
